@@ -17,6 +17,7 @@ If you want to execute module specific tests use following flag:
 or
 `--spec ".\cypress\integration\Tests\Shop_Tests.js"`
 
+
 Notes:
 * Above command will execute all tests on firefox browser. This is commandline way to execute so can be supplied to CI/CD of your choice.
 * Execution will be visible on screen. f you need headless execution then just remove" "--headed" from above command.
@@ -29,6 +30,7 @@ Notes:
 1. What other possible scenario’s would you suggest for testing the Jupiter Toys application?
 
 Answer. 
+      
       1. Login / Logout
       2. Start Shopping feature
       3. Complete E2E Checkout
