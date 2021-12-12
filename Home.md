@@ -42,19 +42,27 @@ Answer.
 
 Answer.
 
-        1. Parallel execution with "--parallel" will be a key to execute multipe tests parallel and minimize execution.
-        2. Framework has capabilities of catering new tests in appropriate strucure, also will add Tags & TestFilters to ensure categorizing tests with appropriate E2E, Smoke, Regression, Validations, etc so it's easy to call them for execution & reference. Framework has capability to add new tests/files in an appropriate manner so it's easy to use and mantain.
+        - Parallel execution with "--parallel" will be a key to execute multipe tests parallel and minimize execution.
+        - Framework has capabilities of catering new tests in appropriate strucure, also will add Tags & TestFilters to ensure categorizing tests
+          with appropriate E2E, Smoke, Regression, Validations, etc so it's easy to call them for execution & reference. 
+        - Framework has capability to add new tests/files in an appropriate manner so it's easy to use and mantain.
 
 3. Describe when to use a BDD approach to automation and when NOT to use BDD
 
 Answer.
 
+
 When to use BDD?
--As per me, BDD should be used for verifying the most important parts of the application using e2e tests. BDD should also be used to verify the wanted behaviour using integration tests. Sometimes it's valuable to implement BDD with Cucumber for unit tests, but only when the business can benefit from it.
 
-When our client or stake holders are none technical and they want to view the test execution result to gain enough confidence on quality, we can use BDD.
 
-In a nutshell, it can be implemented in all the places where the business has reason to have opinions about the behaviour. 
+       - As per me, BDD should be used for verifying the most important parts of the application using e2e tests. 
+       - BDD should also be used to verify the wanted behaviour using integration tests. Sometimes it's valuable to implement BDD with Cucumber for unit tests, 
+         but only when the business can benefit from it. 
+       - When client or stake holders are none technical and they want to view the test execution result to gain enough confidence on quality, 
+         we can use BDD. 
+       - In a nutshell, it can be implemented in all the places where the business has reason to have opinions about the behaviour. 
 
 When not to use BDD?
--When the focus is purely on quality with minimal presentation effort and test execution and results matters for delivery rather gate keepinng. also, when sytem is complex or we are after advance test automation, detailed coding then we should not use BDD.
+
+      - When the focus is purely on quality with minimal presentation effort and test execution and results matters for delivery rather gate keepinng.
+      - also, when sytem is complex or we are after advance test automation, detailed coding then we should not use BDD.
