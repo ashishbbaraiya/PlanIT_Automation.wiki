@@ -9,7 +9,7 @@ I've used Visual Studio Code from - https://code.visualstudio.com/Download
 # To Run the tests
 From Visual Studio Code editor > Terminal > Type folllowing command to execute ALL tests. 
 
-./node_modules/.bin/cypress run --headed --spec ".\cypress\integration\Tests\*" --browser firefox --record --key 8db4dba8-6be9-4669-9c03-fbfa9e8e1786 --tag "test before check-in"
+`./node_modules/.bin/cypress run --headed --spec ".\cypress\integration\Tests\*" --browser firefox --record --key 8db4dba8-6be9-4669-9c03-fbfa9e8e1786 --tag "integration test"`
 
 * Above command will execute all tests on firefox browser. This is commandline way to execute so can be supplied to CI/CD of your choice.
 * Execution will be visible on screen. f you need headless execution then just remove" "--headed" from above command.
