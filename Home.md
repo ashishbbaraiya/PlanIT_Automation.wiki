@@ -11,6 +11,13 @@ From Visual Studio Code editor > Terminal > Type folllowing command to execute A
 
 `./node_modules/.bin/cypress run --headed --spec ".\cypress\integration\Tests\*" --browser firefox --record --key 8db4dba8-6be9-4669-9c03-fbfa9e8e1786 --tag "integration test"`
 
+If you want to execute module specific tests use following flag:
+
+`--spec ".\cypress\integration\Tests\Contact_Tests.js"`
+or
+`--spec ".\cypress\integration\Tests\Shop_Tests.js"`
+
+Notes:
 * Above command will execute all tests on firefox browser. This is commandline way to execute so can be supplied to CI/CD of your choice.
 * Execution will be visible on screen. f you need headless execution then just remove" "--headed" from above command.
 * Results will be recorded on Cypres Dashboard @ https://dashboard.cypress.io/ (you might need specific account access to view results in dashboard)
@@ -20,7 +27,8 @@ From Visual Studio Code editor > Terminal > Type folllowing command to execute A
 
 # Q&A
 1. What other possible scenario’s would you suggest for testing the Jupiter Toys application?
-A. 
+
+Answer. 
       1. Login / Logout
       2. Start Shopping feature
       3. Complete E2E Checkout
@@ -29,13 +37,15 @@ A.
       6. Verify pages content as regression cases.
 
 2. Jupiter Toys is expected to grow and expand its offering into books, tech, and modern art. We are expecting the of tests will grow to a very large number. 1. What approaches could you used to reduce overall execution time? 2. How will your framework cater for this?
-A.
+
+Answer.
 
         1. Parallel execution with "--parallel" will be a key to execute multipe tests parallel and minimize execution.
         2. Framework has capabilities of catering new tests in appropriate strucure, also will add Tags & TestFilters to ensure categorizing tests with appropriate E2E, Smoke, Regression, Validations, etc so it's easy to call them for execution & reference. Framework has capability to add new tests/files in an appropriate manner so it's easy to use and mantain.
 
 3. Describe when to use a BDD approach to automation and when NOT to use BDD
-A.
+
+Answer.
 
 When to use BDD?
 -As per me, BDD should be used for verifying the most important parts of the application using e2e tests. BDD should also be used to verify the wanted behaviour using integration tests. Sometimes it's valuable to implement BDD with Cucumber for unit tests, but only when the business can benefit from it.
